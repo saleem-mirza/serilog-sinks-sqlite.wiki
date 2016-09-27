@@ -1,4 +1,4 @@
-# Serilog.Sinks.SQLite
+
 A lightweight high performance Serilog sink that writes to SQLite database.
 
 ## Getting started
